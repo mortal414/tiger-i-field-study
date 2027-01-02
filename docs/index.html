@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -24,38 +24,65 @@ h1,h2,p{margin:0} h1{font-size:clamp(35px,6vw,72px);font-weight:520;letter-spaci
 .meta{text-align:right;white-space:nowrap}
 h2{font-size:clamp(22px,3.2vw,31px);letter-spacing:-.03em;font-weight:530}
 .cinema{background:#10110e;border:1px solid var(--line)}
-video{display:block;width:100%;aspect-ratio:16/10;object-fit:contain}
-.film-label{display:flex;justify-content:space-between;padding:12px 16px;color:var(--sub);gap:10px;font-size:13px}
-.section-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:35px 0 15px}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.film-label{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;padding:6px 16px;color:var(--sub);gap:10px;font-size:13px}
+.section-header{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between;margin:35px 0 15px}
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 figure{margin:0;min-width:0}
-figure img{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:contain;background:#10110e}
+figure a{display:block;cursor:zoom-in}
+figure img{width:100%;height:auto;display:block;background:#10110e}
 figcaption{display:block;margin:8px 0 12px}
 figcaption strong{font-size:15px;font-weight:560}
 figcaption span{display:block;color:var(--sub);font-size:14px}
-footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;display:flex;gap:18px;justify-content:space-between;color:var(--sub);font-size:13px}
-a{color:var(--accent)} a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-@media(max-width:620px){header{display:block}.meta{text-align:left;margin-top:12px}.gallery{grid-template-columns:1fr}footer{display:block}.film-label{flex-wrap:wrap}}
+footer{flex-wrap:wrap;border-top:1px solid var(--line);margin-top:28px;padding-top:18px;display:flex;gap:18px;justify-content:space-between;color:var(--sub);font-size:13px}
+a{color:var(--accent)} a:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.film-label a,footer a{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 1.1rem;align-items:center}
+@media(max-width:620px){header{display:block}.meta{text-align:left;margin-top:12px}.gallery{grid-template-columns:1fr}footer{display:block}}
 </style>
 </head>
 <body>
 <main>
 <header><div>
-<div class="kicker">Blender visual study · 01</div><h1>Tiger I</h1><p class="lede">Field &amp; interior study. An independent visual interpretation of the historical vehicle, focusing on appearance, material, wear and atmosphere.</p>
+<div class="kicker">Blender visual study · 01</div><h1>Tiger I</h1><p class="lede">Field &amp; interior study. The same dusty paint goes from a cloudy field to the studio. Inside, daylight through the hatch falls on the worn seat below.</p>
 </div><div class="meta">December 2026<br>Studio tour</div></header>
-<section aria-labelledby="film-heading">
+<section id="film" aria-labelledby="film-heading">
 <div class="cinema">
-<video controls playsinline preload="metadata" poster="media/poster.jpg">
+<video controls playsinline preload="none" width="1920" height="1080" poster="media/poster.jpg" aria-label="Tiger I field and interior tour">
 <source src="media/tour-v4.mp4" type="video/mp4">
 Your browser does not support embedded video. <a href="media/tour-v4.mp4">Open the studio tour.</a>
 </video>
-<div class="film-label"><span id="film-heading">Field &amp; Interior · Studio film</span><a href="media/tour-v4.mp4">Open video</a></div>
+<div class="film-label"><span id="film-heading">Studio tour · 39 s · Silent</span><a href="media/tour-v4.mp4">Open MP4</a></div>
 </div></section>
-<section aria-labelledby="gallery-heading">
-<div class="section-header"><h2 id="gallery-heading">Selected renders</h2><span class="meta">Exterior / Interior</span></div>
-<div class="gallery"><figure><a href="media/poster.jpg"><img src="media/poster.jpg" alt="The vehicle in a neutral outdoor setting, showing its weathered finish." loading="lazy" width="1920"></a><figcaption><strong>Field study</strong><span>The vehicle in a neutral outdoor setting, showing its weathered finish.</span></figcaption></figure><figure><a href="media/daylight.jpg"><img src="media/daylight.jpg" alt="An exterior view in even light, with the paint, surfaces and wear in focus." loading="lazy" width="1920"></a><figcaption><strong>Diffuse daylight</strong><span>An exterior view in even light, with the paint, surfaces and wear in focus.</span></figcaption></figure><figure><a href="media/interior.jpg"><img src="media/interior.jpg" alt="A view of the revised interior showing light-painted surfaces, textiles and wear." loading="lazy" width="1920"></a><figcaption><strong>Across the compartment</strong><span>A view of the revised interior showing light-painted surfaces, textiles and wear.</span></figcaption></figure><figure><a href="media/seat.jpg"><img src="media/seat.jpg" alt="A closer view of the upholstery and surrounding surfaces." loading="lazy" width="1920"></a><figcaption><strong>Seat under the hatch</strong><span>A closer view of the upholstery and surrounding surfaces.</span></figcaption></figure></div>
+<section id="stills" aria-labelledby="gallery-heading">
+<div class="section-header"><h2 id="gallery-heading">Selected renders</h2><span class="meta">Open for full size</span></div>
+<div class="gallery">
+  <figure>
+    <a href="media/poster.jpg"><img src="media/poster.jpg" alt="Tiger I on a dirt track between fields under a gray sky" width="1920" height="1152" loading="lazy"></a>
+    <figcaption><strong>In the field</strong><span>The grass and track pick up the yellow and brown tones of the paint.</span></figcaption>
+  </figure>
+  <figure>
+    <a href="media/daylight.jpg"><img src="media/daylight.jpg" alt="Sand and olive paint on the Tiger I against a gray studio background" width="1920" height="1152" loading="lazy"></a>
+    <figcaption><strong>In the studio</strong><span>The same finish in even light, with the field and sky taken out.</span></figcaption>
+  </figure>
+  <figure>
+    <a href="media/interior.jpg"><img src="media/interior.jpg" alt="A chipped ivory rail crosses the dark lower half of the compartment" width="1920" height="1280" loading="lazy"></a>
+    <figcaption><strong>Across the compartment</strong><span>The ivory paint gives way to blue-gray panels below the seat.</span></figcaption>
+  </figure>
+  <figure>
+    <a href="media/seat.jpg"><img src="media/seat.jpg" alt="A circular black cushion under a bright open hatch" width="1920" height="1280" loading="lazy"></a>
+    <figcaption><strong>Seat under the hatch</strong><span>Light from above picks out the scuffed surface of the cushion.</span></figcaption>
+  </figure>
+</div>
 </section>
-<footer><p>Independent historical visual artwork. Some details are artistic interpretations; not a downloadable model or a technical reconstruction.</p><a href="https://github.com/mortal414/tiger-i-field-study">GitHub</a></footer>
+<footer>
+  <p>A Blender interpretation of the Tiger I. Some interior details and finishes are estimates.</p>
+  <nav aria-label="Related work">
+    <a href="https://mortal414.github.io/tiger-ii-field-study/">Tiger II</a>
+    <a href="https://github.com/mortal414/tiger-i-field-study">Repository</a>
+    <a href="https://github.com/mortal414/mortal414/blob/main/3d-studies.md">3D Studies</a>
+  </nav>
+</footer>
 </main>
 </body>
 </html>
