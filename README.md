@@ -8,3 +8,5 @@ An independent Blender visual study of the World War II Tiger I. The project exp
 [**Watch the studio tour**](https://mortal414.github.io/tiger-i-field-study/) · [Exterior in daylight](docs/media/daylight.jpg) · [Interior](docs/media/interior.jpg) · [Seating detail](docs/media/seat.jpg)
 
 A visual-art showcase: rendered images and a short tour of the Blender artwork, not a downloadable model or engineering reference.
+
+[More 3D studies](https://github.com/mortal414/mortal414/blob/main/3d-studies.md).
